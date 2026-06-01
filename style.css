@@ -1,0 +1,18 @@
+body {
+text-align: center;
+}
+
+.hero-image {
+  background-image:url(Banner.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 150px;
+  margin-top: 80%;
+  opacity: 40%;
+}
+
+img {
+size: 40%;
+}
+
